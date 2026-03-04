@@ -2,7 +2,7 @@
  * i18n support
  *
  * Replace text or attribute of DOM element with i18n message.
- * See https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Internationalization
+ * See https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization
  *
  * elements with class i18n
  * data-i18n_attr_xxx for element attributes
@@ -27,7 +27,7 @@ $(document).ready(function () {
             var msgId = $(this).data("i18n_text");
             var msg = getI18nMessage(msgId);
             // If a message can't be found, firefox return "\"??" ad logs an error, chrome return ""
-            // See https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/i18n/getMessage
+            // See https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/i18n/getMessage
             if (msg && msg != "\"??") {
                 $(this).text(msg);
             }
