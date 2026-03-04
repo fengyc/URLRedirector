@@ -85,7 +85,7 @@ Release 中包含了各个版本的压缩包 [https://github.com/fengyc/URLRedir
     
     不在 Rule 对象描述中的字段可随意添加，不影响结果；
     请求方法可为 GET / POST / DELETE 等等，如 `["GET", "POST"]`；
-    URL 资源类型见 [ResourceType](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/webRequest/ResourceType) 。
+    URL 资源类型见 [ResourceType](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/webRequest/ResourceType) 。
     
     在线规则使用一个包含了规则列表的 json 格式的文件表示：
     

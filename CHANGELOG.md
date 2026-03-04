@@ -38,7 +38,7 @@
 
 **v1.2.5** 修复 background 中的 BUG
 
-**v1.2.4** 在 background 中用 [alarms](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/alarms) 代替 setInterval
+**v1.2.4** 在 background 中用 [alarms](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/alarms) 代替 setInterval
 
 **v1.2.3** 界面调整，修正在线链接打开事件的 bug
 
